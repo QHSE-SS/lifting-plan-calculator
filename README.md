@@ -6,7 +6,7 @@ A single-file, offline web tool for planning a crane lift: enter the load, riggi
 - Works with no internet connection: open the file and it runs.
 - Exports a two-page PDF of the calculation for the record.
 
-Live tool: https://fatimastore.github.io/lifting-plan-calculator/
+Live tool: https://qhse-ss.github.io/lifting-plan-calculator/
 
 ## Trial version / نسخة تجريبية
 
